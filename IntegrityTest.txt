@@ -1,0 +1,7 @@
+Python for Networking - Assignment 3
+
+Student# 000895503
+
+Hello
+
+This is my file for hashing Project.
