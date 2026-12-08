@@ -72,5 +72,13 @@ python FileHash.py IntegrityTest.txt --save
 
 
 
+Reflection:
+
+
+
+While working on file hashing project, I've learned many skills about hashing, file management handling, and how to use the command arguments. Many challenges I've faced and one of them hoe to deal and fix error with my codes, like with variable names and identitation. another challenge was the that made some problems to me while write the code is the pathes for the files while saving the hashes values. One of the hardest parts in this project is the (comparing hashes part) after generated new one and compare it with the saved hashes, I completed that part but still need more modification to become more efficient. I used the skilled we learned from module one how to use GitHub to save my work and update or track it when needed along with looking for errors and fix it.
+
+
+
 
 
