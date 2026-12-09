@@ -1,10 +1,13 @@
+#Assignment-3
+#Python-File-Hashing-000895503
+#Python command line Project for creating file hashing value and check errors then compare it
 
 import hashlib
 from argparse import ArgumentParser
 
-#print(hashlib.algorithms_available)
 
-#The_File_Hash = hashlib.sha256()
+
+#The below functions used to generate a hash
 
 def GenerateHash(FileName, algorithm):
 
@@ -15,12 +18,15 @@ def GenerateHash(FileName, algorithm):
     File_To_Input.close()
     return The_File_Hash.hexdigest()
 
+# the below code to save the hashes to hashes.txt
+
 def SaveHash(FileName, Algorithm, HashValue):
     
     Saved_Hashes = open("hashes.txt", "a")
     Saved_Hashes.write(FileName + "," + Algorithm  + "," + HashValue + "\n")
     Saved_Hashes.close()
 
+#This code we used it to try compare between the hashes we saved
 def compareHash(FileName, Algorithm, Hashvalue):
     Saved_Hashes = open("hashes.txt", "r")
     Saved_Data = Saved_Hashes.readlines()
@@ -28,6 +34,7 @@ def compareHash(FileName, Algorithm, Hashvalue):
     for Line in Saved_Data:
         print (Line)
 
+#this code to get the file name from the user
 Parser = ArgumentParser(description="Generate a hash value for a file")
 
 Parser.add_argument("FileName", help="file to generate a hash value for")
@@ -37,6 +44,7 @@ Parser.add_argument("--save", action="store_true", help="Save the hash value to 
 
 MyArgs = Parser.parse_args()
 
+#this part of the code to if the file is exist and to show the hash
 try:
     HashValue = GenerateHash(MyArgs.FileName, MyArgs.algorithm)
     print(HashValue)
